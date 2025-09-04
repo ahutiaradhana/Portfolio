@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #f5f7fa;
+      color: #333;
+    }
+
+    /* Navbar */
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #1e293b;
+      padding: 15px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    /* About Section */
+    .about {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 80vh;
+      padding: 50px 10%;
+      gap: 40px;
+    }
+
+    .about img {
+      width: 200px;
+      height: 250px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid #38bdf8;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+    .about img:hover {
+      transform: scale(1.05);
+    }
+
+    .about-text {
+      max-width: 600px;
+    }
+
+    h2 {
+      color: #1e293b;
+      margin-bottom: 15px;
+      font-size: 28px;
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .about {
+        flex-direction: column;
+        text-align: center;
+      }
+      .about img {
+        margin-bottom: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+  </nav>
+
+  <section class="about">
+    <img src="IMG_20240905_202801.jpg" alt="Ahuti Aradhana Sahoo">
+    <div class="about-text">
+      <h2>About Me</h2>
+      <p>Hello! I’m <strong>Ahuti Aradhana Sahoo</strong> from Rourkela, Odisha.  
+         I am pursuing <strong>B.Tech in Computer Science</strong> at GIET University.  
+         I am passionate about <strong>coding, web development, dance, fashion, and editing</strong>.  
+         My strengths include <strong>patience, confidence, adaptability, and a positive attitude</strong>.  
+         I aim to leverage my technical expertise to grow in the IT industry and contribute to impactful projects.</p>
+    </div>
+  </section>
+</body>
+</html>
